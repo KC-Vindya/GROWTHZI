@@ -1,0 +1,302 @@
+{
+	"info": {
+		"_postman_id": "ai-social-media-manager",
+		"name": "AI Social Media Manager API",
+		"description": "Complete API collection for the AI Social Media Manager Backend System",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/health",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"health"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Business Analysis",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"website_url\": \"https://www.goldsgym.com\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/business/analyze",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"business",
+						"analyze"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Industry News",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"industry\": \"gym\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/news/industry",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"news",
+						"industry"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Content Generation",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"business_id\": \"business_1234567890\",\n  \"preferences\": {\n    \"tone\": \"professional\",\n    \"post_type\": \"tip\",\n    \"frequency\": 3\n  }\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/content/generate",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"content",
+						"generate"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Weekly Schedule",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"business_id\": \"business_1234567890\",\n  \"frequency\": 3,\n  \"preferred_days\": [\"Monday\", \"Wednesday\", \"Friday\"]\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/schedule/weekly",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"schedule",
+						"weekly"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Weekly Posts",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/posts/weekly/business_1234567890",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"posts",
+						"weekly",
+						"business_1234567890"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Post",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"content\": \"Updated post content for testing! 🚀\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/posts/post_1234567890",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"posts",
+						"post_1234567890"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Post",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/posts/post_1234567890",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"posts",
+						"post_1234567890"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Facebook Connection",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"page_name\": \"My Business Page\",\n  \"access_token\": \"mock_token_12345\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/facebook/connect",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"facebook",
+						"connect"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Publish to Facebook",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/facebook/publish/post_1234567890",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"facebook",
+						"publish",
+						"post_1234567890"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000",
+			"type": "string"
+		}
+	]
+} 
